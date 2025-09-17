@@ -1,0 +1,196 @@
+/* TODO: substituir as variáveis abaixo pelas cores do PDF */
+:root {
+  /* Cores principais - baseadas no logo (verde escuro, off-white) */
+  --primary: 34 139 34; /* Verde escuro */
+  --primary-foreground: 255 255 255;
+  
+  --secondary: 245 245 245; /* Off-white */
+  --secondary-foreground: 0 0 0;
+  
+  --accent: 46 160 67; /* Verde mais claro */
+  --accent-foreground: 255 255 255;
+  
+  --muted: 248 250 252;
+  --muted-foreground: 100 116 139;
+  
+  --destructive: 239 68 68;
+  --destructive-foreground: 255 255 255;
+  
+  --border: 226 232 240;
+  --input: 226 232 240;
+  --ring: 34 139 34;
+  
+  --background: 255 255 255;
+  --foreground: 15 23 42;
+  
+  --card: 255 255 255;
+  --card-foreground: 15 23 42;
+  
+  --popover: 255 255 255;
+  --popover-foreground: 15 23 42;
+  
+  /* Cores específicas do Eco Transparência */
+  --eco-green: 34 139 34;
+  --eco-green-light: 46 160 67;
+  --eco-green-dark: 22 101 52;
+  --eco-off-white: 248 250 252;
+  --eco-gray: 100 116 139;
+  --eco-dark: 15 23 42;
+  
+  /* Score colors */
+  --score-excellent: 34 197 94; /* Verde */
+  --score-good: 59 130 246; /* Azul */
+  --score-warning: 245 158 11; /* Amarelo */
+  --score-poor: 239 68 68; /* Vermelho */
+  
+  /* Base publica colors */
+  --base-ibama: 34 139 34;
+  --base-icmbio: 59 130 246;
+  --base-mte: 245 158 11;
+  --base-portal: 139 69 19;
+}
+
+.dark {
+  --primary: 46 160 67;
+  --primary-foreground: 255 255 255;
+  
+  --secondary: 30 41 59;
+  --secondary-foreground: 248 250 252;
+  
+  --accent: 34 139 34;
+  --accent-foreground: 255 255 255;
+  
+  --muted: 30 41 59;
+  --muted-foreground: 148 163 184;
+  
+  --destructive: 239 68 68;
+  --destructive-foreground: 255 255 255;
+  
+  --border: 51 65 85;
+  --input: 51 65 85;
+  --ring: 46 160 67;
+  
+  --background: 15 23 42;
+  --foreground: 248 250 252;
+  
+  --card: 30 41 59;
+  --card-foreground: 248 250 252;
+  
+  --popover: 30 41 59;
+  --popover-foreground: 248 250 252;
+  
+  /* Cores específicas do Eco Transparência - modo escuro */
+  --eco-green: 46 160 67;
+  --eco-green-light: 74 222 128;
+  --eco-green-dark: 34 139 34;
+  --eco-off-white: 30 41 59;
+  --eco-gray: 148 163 184;
+  --eco-dark: 248 250 252;
+}
+
+/* Utility classes para cores específicas */
+.text-eco-green {
+  color: rgb(var(--eco-green));
+}
+
+.bg-eco-green {
+  background-color: rgb(var(--eco-green));
+}
+
+.border-eco-green {
+  border-color: rgb(var(--eco-green));
+}
+
+.text-eco-green-light {
+  color: rgb(var(--eco-green-light));
+}
+
+.bg-eco-green-light {
+  background-color: rgb(var(--eco-green-light));
+}
+
+.text-eco-green-dark {
+  color: rgb(var(--eco-green-dark));
+}
+
+.bg-eco-green-dark {
+  background-color: rgb(var(--eco-green-dark));
+}
+
+.bg-eco-off-white {
+  background-color: rgb(var(--eco-off-white));
+}
+
+.text-eco-gray {
+  color: rgb(var(--eco-gray));
+}
+
+.text-eco-dark {
+  color: rgb(var(--eco-dark));
+}
+
+/* Score colors */
+.text-score-excellent {
+  color: rgb(var(--score-excellent));
+}
+
+.bg-score-excellent {
+  background-color: rgb(var(--score-excellent));
+}
+
+.text-score-good {
+  color: rgb(var(--score-good));
+}
+
+.bg-score-good {
+  background-color: rgb(var(--score-good));
+}
+
+.text-score-warning {
+  color: rgb(var(--score-warning));
+}
+
+.bg-score-warning {
+  background-color: rgb(var(--score-warning));
+}
+
+.text-score-poor {
+  color: rgb(var(--score-poor));
+}
+
+.bg-score-poor {
+  background-color: rgb(var(--score-poor));
+}
+
+/* Base publica colors */
+.text-base-ibama {
+  color: rgb(var(--base-ibama));
+}
+
+.bg-base-ibama {
+  background-color: rgb(var(--base-ibama));
+}
+
+.text-base-icmbio {
+  color: rgb(var(--base-icmbio));
+}
+
+.bg-base-icmbio {
+  background-color: rgb(var(--base-icmbio));
+}
+
+.text-base-mte {
+  color: rgb(var(--base-mte));
+}
+
+.bg-base-mte {
+  background-color: rgb(var(--base-mte));
+}
+
+.text-base-portal {
+  color: rgb(var(--base-portal));
+}
+
+.bg-base-portal {
+  background-color: rgb(var(--base-portal));
+}
